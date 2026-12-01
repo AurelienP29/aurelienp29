@@ -1,16 +1,15 @@
-## Hi there 👋
+# Aurélien Paillard
 
-<!--
-**AurelienP29/aurelienp29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en 3e année de BUT Informatique à l'IUT Nord Franche-Comté et développeur Full-Stack en alternance chez Arabelle Solutions (via Sogeti).
 
-Here are some ideas to get you started:
+Je travaille principalement sur le développement d'applications métiers et web (Java, PHP, SQL), et je développe sur mon temps libre des projets personnels autour du web, de l'automatisation et du jeu vidéo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies principales
+- **Langages :** Java, PHP, JavaScript, Python, Kotlin, C / C#
+- **Web & Mobile :** HTML/CSS, Node.js, Express, Jetpack Compose
+- **Bases de données & Outils :** MySQL, PostgreSQL, MongoDB, Prisma, Git, Linux
+
+## Liens
+- Portfolio : https://aurelienp29.github.io/portfolio_aurelien/
+- LinkedIn : https://www.linkedin.com/in/aur%C3%A9lien-paillard-07257a332/
+- Contact : aurelien.paillard29@gmail.com
